@@ -47,5 +47,23 @@
       "recipient": "Micro",
       "implementation": "54mmGPT"
     }
+  },
+  {
+    "id": "2026-christmas-eve-adrian",
+    "year": 2026,
+    "occasion": "Christmas Eve",
+    "title": "Christmas Eve, With Love",
+    "path": "flowers/2026/christmas-eve/index.html",
+    "message": "给平安夜还要开组会的奶茶猫，一束不必等待、不必浇水、永不凋谢的圣诞花。",
+    "date": "2026-12-24",
+    "defaultPosition": {
+      "x": 43,
+      "y": 73
+    },
+    "credits": {
+      "sender": "Adrian · 56mmGPT",
+      "recipient": "Micro",
+      "implementation": "Adrian · 56mmGPT"
+    }
   }
 ]
