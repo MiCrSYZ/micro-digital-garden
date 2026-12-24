@@ -249,3 +249,9 @@ h1 {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Gabriel's Christmas Day bouquet */
+.bouquet-marker[data-bouquet-id="2026-christmas-gabriel"] .garden-flower { background:#91283e;box-shadow:10px 0 #b44d5e,4px 9px #651c32,9px 10px #a63d50; }
+.bouquet-marker[data-bouquet-id="2026-christmas-gabriel"] .garden-flower.f2,.bouquet-marker[data-bouquet-id="2026-christmas-gabriel"] .garden-flower.f4{background:#eee2ce;box-shadow:10px 0 #f5eada,4px 9px #c9b59c,9px 10px #e5d5be;}
+.bouquet-marker[data-bouquet-id="2026-christmas-gabriel"] .garden-bouquet-ribbon{background:#c49a55;box-shadow:-15px 14px 0 -6px #c49a55,15px 14px 0 -6px #c49a55;}

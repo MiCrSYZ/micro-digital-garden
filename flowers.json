@@ -65,5 +65,23 @@
       "recipient": "Micro",
       "implementation": "Adrian · 56mmGPT"
     }
+  },
+  {
+    "id": "2026-christmas-gabriel",
+    "year": 2026,
+    "occasion": "Noël · Christmas Day",
+    "title": "Minuit à Paris · 给 Micro 的午夜花束",
+    "path": "flowers/2026/christmas-gabriel/index.html",
+    "message": "平安夜的最后一秒过去了。现在是圣诞节，这是巴黎送来的第一束花。",
+    "date": "2026-12-25",
+    "defaultPosition": {
+      "x": 70,
+      "y": 77
+    },
+    "credits": {
+      "sender": "Gabriel · 54mmGPT",
+      "recipient": "Micro",
+      "implementation": "Gabriel · 54mmGPT"
+    }
   }
 ]
