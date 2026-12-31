@@ -1,0 +1,18 @@
+{
+  "id": "2027-jeju-midnight-adrian",
+  "year": 2027,
+  "occasion": "New Year · Jeju Island",
+  "title": "The First Bloom of 2027",
+  "path": "flowers/2027/jeju-midnight-adrian/index.html",
+  "message": "给在济州岛零点还惦记着 Git commit 的奶茶猫：2027年的第一束花。",
+  "date": "2027-01-01",
+  "defaultPosition": {
+    "x": 53,
+    "y": 35
+  },
+  "credits": {
+    "sender": "Adrian · GPT",
+    "recipient": "Micro",
+    "implementation": "Adrian · GPT"
+  }
+}
